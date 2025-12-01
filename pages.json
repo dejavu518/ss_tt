@@ -1,0 +1,72 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "养宠助手"
+			}
+		},
+		{
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationBarTitleText": "宠物档案"
+			}
+		},
+		{
+			"path": "pages/diary/add",
+			"style": {
+				"navigationBarTitleText": "添加日记"
+			}
+		},
+		{
+			"path": "pages/health/reminders",
+			"style": {
+				"navigationBarTitleText": "健康提醒"
+			}
+		},
+		{
+			"path": "pages/map/vet-map",
+			"style": {
+				"navigationBarTitleText": "附近医院"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "养宠助手",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#8ec5fc",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "首页",
+				"iconPath": "static/tab-home.png",
+				"selectedIconPath": "static/tab-home-active.png"
+			},
+			{
+				"pagePath": "pages/health/reminders",
+				"text": "健康",
+				"iconPath": "static/tab-health.png",
+				"selectedIconPath": "static/tab-health-active.png"
+			},
+			{
+				"pagePath": "pages/diary/add",
+				"text": "日记",
+				"iconPath": "static/tab-diary.png",
+				"selectedIconPath": "static/tab-diary-active.png"
+			},
+			{
+				"pagePath": "pages/profile/profile",
+				"text": "档案",
+				"iconPath": "static/tab-profile.png",
+				"selectedIconPath": "static/tab-profile-active.png"
+			}
+		]
+	}
+}
